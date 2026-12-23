@@ -34,10 +34,10 @@ export const OnboardingTutorialModal: React.FC<OnboardingTutorialModalProps> = (
       badge: "Layanan Darurat Mobilitas",
       title: "Selamat Datang di Trobos",
       subtitle: "Solusi penyelamat saat Anda terjebak kemacetan parah atau kendala di jalan.",
-      icon: <Sparkles className="w-8 h-8 text-[#FF4D00]" />,
+      icon: <Sparkles className="w-8 h-8 text-[#C27651]" />,
       illustration: (
         <div className="p-4 bg-orange-50 dark:bg-orange-950/40 rounded-2xl border border-orange-200 dark:border-orange-800/60 flex items-center justify-center gap-4">
-          <div className="w-12 h-12 rounded-xl bg-white dark:bg-slate-900 border border-orange-200 dark:border-orange-800 flex items-center justify-center text-[#FF4D00] shadow-sm">
+          <div className="w-12 h-12 rounded-xl bg-white dark:bg-slate-900 border border-orange-200 dark:border-orange-800 flex items-center justify-center text-[#C27651] shadow-sm">
             <span className="font-black text-lg">T</span>
           </div>
           <div className="text-left text-xs">
@@ -89,7 +89,7 @@ export const OnboardingTutorialModal: React.FC<OnboardingTutorialModalProps> = (
       illustration: (
         <div className="p-3.5 bg-slate-50 dark:bg-slate-800/80 rounded-xl border border-slate-200 dark:border-slate-700 space-y-2 text-left text-xs">
           <div className="flex items-center gap-2">
-            <div className="w-5 h-5 rounded-full bg-[#FF4D00] text-white flex items-center justify-center font-bold text-[10px]">1</div>
+            <div className="w-5 h-5 rounded-full bg-[#C27651] text-white flex items-center justify-center font-bold text-[10px]">1</div>
             <span className="font-semibold text-slate-800 dark:text-slate-200">Tekan tombol “MINTA BANTUAN”</span>
           </div>
           <div className="flex items-center gap-2">
@@ -111,7 +111,7 @@ export const OnboardingTutorialModal: React.FC<OnboardingTutorialModalProps> = (
       badge: "Transparansi Peta",
       title: "Pelacakan Ganda Real-Time",
       subtitle: "Pantau posisi motor Anda dan mobil Anda secara terpisah.",
-      icon: <Navigation className="w-8 h-8 text-[#FF4D00]" />,
+      icon: <Navigation className="w-8 h-8 text-[#C27651]" />,
       illustration: (
         <div className="p-3.5 bg-slate-50 dark:bg-slate-800/80 rounded-xl border border-slate-200 dark:border-slate-700 space-y-2 text-left text-xs">
           <div className="flex justify-between items-center bg-white dark:bg-slate-900 p-2 rounded-lg border border-slate-200 dark:border-slate-700">
@@ -186,7 +186,7 @@ export const OnboardingTutorialModal: React.FC<OnboardingTutorialModalProps> = (
 
         {/* Step Badge */}
         <div>
-          <span className="text-[10px] font-bold uppercase tracking-wider px-2.5 py-1 rounded-full bg-orange-100 text-[#FF4D00] dark:bg-orange-950/70 dark:text-orange-400">
+          <span className="text-[10px] font-bold uppercase tracking-wider px-2.5 py-1 rounded-full bg-orange-100 text-[#C27651] dark:bg-orange-950/70 dark:text-orange-400">
             {currentSlide.badge} • Langkah {step + 1} dari {slides.length}
           </span>
           <h2 className="text-xl font-black text-slate-900 dark:text-white tracking-tight mt-2">
@@ -218,7 +218,7 @@ export const OnboardingTutorialModal: React.FC<OnboardingTutorialModalProps> = (
               onClick={() => setStep(i)}
               className={`h-2 rounded-full transition-all ${
                 i === step
-                  ? "w-6 bg-[#FF4D00]"
+                  ? "w-6 bg-[#C27651]"
                   : "w-2 bg-slate-200 dark:bg-slate-700 hover:bg-slate-300 dark:hover:bg-slate-600"
               }`}
               aria-label={`Ke slide ${i + 1}`}
@@ -250,7 +250,7 @@ export const OnboardingTutorialModal: React.FC<OnboardingTutorialModalProps> = (
           <button
             type="button"
             onClick={handleNext}
-            className="flex-1 max-w-[200px] ml-auto py-3 rounded-xl bg-[#FF4D00] hover:bg-[#E64500] text-white text-xs font-black shadow-sm transition active:scale-[0.99] flex items-center justify-center gap-1.5"
+            className="flex-1 max-w-[200px] ml-auto py-3 rounded-xl bg-[#AD6240] hover:bg-[#93502F] text-white text-xs font-black shadow-sm transition active:scale-[0.99] flex items-center justify-center gap-1.5"
           >
             <span>{isLast ? "Mulai Gunakan Trobos" : "Lanjut"}</span>
             <ArrowRight className="w-4 h-4" />

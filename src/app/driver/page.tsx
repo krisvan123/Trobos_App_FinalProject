@@ -6,6 +6,7 @@ import { useTrobosStore } from "@/store/useTrobosStore";
 import { ArrowLeft, ArrowRight, Bike, CarFront, CheckCircle2, ChevronRight, ClipboardCheck,
   Clock3, MapPin, MessageCircle, Moon, Navigation2, RadioTower, Route, Send, ShieldCheck, Sun, Truck, Wrench } from "lucide-react";
 import {formatRupiah} from "@/lib/formatters";
+import { BrandMark } from "@/components/common/BrandMark";
 
 const stateLabel: Record<string,string> = {
   REQUESTED:"Menunggu konfirmasi pelanggan", SEARCHING_TANDEM:"Mencari armada demo",
@@ -34,7 +35,7 @@ export default function DriverPage() {
   return <main className="tr-operator-page">
     <header className="tr-operator-header">
       <Link href="/app" className="tr-operator-back"><ArrowLeft size={17}/> Tampilan pelanggan</Link>
-      <span className="tr-operator-brand"><span>TR</span> TROBOS <b>/ OPERATOR DEMO</b></span>
+      <span className="tr-operator-brand"><BrandMark size={34}/> TROBOS <b>/ OPERATOR DEMO</b></span>
       <button type="button" className="tr-operator-theme" onClick={toggleTheme} aria-label="Ganti tema">{theme==="dark"?<Sun size={18}/>:<Moon size={18}/>}</button>
     </header>
     <div className="tr-operator-container">

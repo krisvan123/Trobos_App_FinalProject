@@ -36,9 +36,9 @@ export default function RegisterPage() {
     setBusy(true);
     try {
       if (hasBackend) {
-        const response = await fetch("/api/auth", {
+        const response = await fetch("/api/auth/register", {
           method: "POST", headers: { "Content-Type": "application/json" },
-          body: JSON.stringify({ action: "register", email: form.email.trim(), password: form.password, name: form.name.trim() }),
+          body: JSON.stringify({ email: form.email.trim(), password: form.password, name: form.name.trim() }),
         });
         const data = await response.json().catch(() => ({}));
         if (!response.ok) throw new Error(data.error || "Pendaftaran gagal.");

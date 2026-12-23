@@ -26,9 +26,9 @@ export default function ResetPasswordPage() {
     if (password !== confirm) { setError("Konfirmasi password belum sama."); return; }
     setError(""); setBusy(true);
     try {
-      const response = await fetch("/api/auth", {
+      const response = await fetch("/api/auth/reset-password", {
         method: "POST", headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ action: "reset", accessToken: token, password }),
+        body: JSON.stringify({ accessToken: token, password }),
       });
       const data = await response.json().catch(() => ({}));
       if (!response.ok) throw new Error(data.error || "Tautan pemulihan tidak berlaku.");

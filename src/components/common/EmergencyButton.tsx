@@ -25,7 +25,7 @@ export const EmergencyButton: React.FC<EmergencyButtonProps> = ({
         disabled={disabled}
         aria-label="Simulasikan permintaan bantuan evakuasi"
         className={cn(
-          "w-full bg-[#FF4D00] hover:bg-[#E64500] active:scale-[0.99] text-white rounded-2xl shadow-elevated transition-all duration-150 flex items-center justify-between",
+          "w-full bg-[#AD6240] hover:bg-[#93502F] active:scale-[0.99] text-white rounded-2xl shadow-elevated transition-all duration-150 flex items-center justify-between",
           compact ? "p-3.5" : "p-4 sm:p-5"
         )}
       >

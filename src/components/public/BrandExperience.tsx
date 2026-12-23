@@ -4,14 +4,15 @@ import React from "react";
 import Link from "next/link";
 import {
   ArrowLeft, ArrowRight, ArrowUpRight, Check, MapPin, Moon,
-  Navigation2, Route, ShieldCheck, Sun, Truck, Zap
+  Navigation2, Route, ShieldCheck, Sun, Truck
 } from "lucide-react";
 import { useTrobosStore } from "@/store/useTrobosStore";
+import { BrandMark } from "@/components/common/BrandMark";
 
 export function BrandLockup({ compact = false }: { compact?: boolean }) {
   return (
     <Link href="/" aria-label="TROBOS — Beranda" className="tr-brand">
-      <span className="tr-brand-symbol"><Zap size={compact ? 18 : 21} strokeWidth={2.7}/></span>
+      <BrandMark size={compact ? 34 : 40}/>
       <span className="tr-brand-word">TROBOS<span className="tr-brand-dot">.</span></span>
     </Link>
   );
@@ -35,7 +36,7 @@ export function PublicHeader({ minimal = false }: { minimal?: boolean }) {
             ? <Link className="tr-header-link" href="/"><ArrowLeft size={16}/> Beranda</Link>
             : <>
               <Link className="tr-header-link" href="/login">Masuk</Link>
-              <Link className="tr-header-primary" href="/app">Pesan bantuan <ArrowUpRight size={16}/></Link>
+              <Link className="tr-header-primary" href="/app">Pesan<span className="tr-header-primary-more"> bantuan</span> <ArrowUpRight size={16}/></Link>
             </>
           }
         </nav>

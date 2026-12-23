@@ -63,7 +63,7 @@ export default function VehiclesPage() {
         </div>
         <button
           onClick={() => setIsAddModalOpen(true)}
-          className="flex items-center gap-1.5 px-4 py-2.5 rounded-xl bg-slate-900 dark:bg-slate-800 hover:bg-slate-800 dark:hover:bg-slate-700 text-white text-xs font-bold transition shadow-sm"
+          className="flex items-center justify-center gap-1.5 shrink-0 px-4 py-2.5 rounded-xl bg-slate-900 dark:bg-slate-800 hover:bg-slate-800 dark:hover:bg-slate-700 text-white text-xs font-bold transition shadow-sm"
         >
           <Plus className="w-4 h-4" />
           <span>Tambah Mobil</span>
@@ -85,13 +85,13 @@ export default function VehiclesPage() {
               }`}
             >
               {isActive && (
-                <span className="absolute top-3.5 right-3.5 px-2 py-0.5 rounded-full bg-[#C27651]/10 dark:bg-[#C27651]/15 text-[#C27651] dark:text-[#DE9D7A] border border-[#C27651]/30 dark:border-[#C27651]/35 text-[10px] font-bold uppercase tracking-wider flex items-center gap-1">
+                <span className="w-fit mb-3 px-2 py-0.5 rounded-full bg-[#C27651]/10 dark:bg-[#C27651]/15 text-[#C27651] dark:text-[#DE9D7A] border border-[#C27651]/30 dark:border-[#C27651]/35 text-[10px] font-bold uppercase tracking-wider flex items-center gap-1">
                   <Check className="w-3 h-3" /> Mobil Utama
                 </span>
               )}
 
               <div className="flex items-center gap-3 mb-3">
-                <div className="w-10 h-10 rounded-xl bg-slate-100 dark:bg-slate-800 flex items-center justify-center text-slate-700 dark:text-slate-300">
+                <div className="w-10 h-10 shrink-0 rounded-xl bg-slate-100 dark:bg-slate-800 flex items-center justify-center text-slate-700 dark:text-slate-300">
                   <Car className="w-5 h-5" />
                 </div>
                 <div>

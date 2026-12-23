@@ -45,7 +45,19 @@ When the key is absent or rejected, the app displays OpenStreetMap as an actual 
 5. Test registration, email confirmation where required, login, recording a demo request and logout.
 6. In Supabase Auth URL Configuration, add `https://YOUR-HOST/reset-password` (and the local equivalent) to the redirect allow-list to enable email password recovery.
 
-The Next.js `/api/auth` handler sets HttpOnly SameSite cookies and verifies Supabase sessions. The `/api/trips` handler stores *demo request records* in a Supabase Postgres table protected by Row Level Security; only the authenticated user may read/write their records. Server/API credentials are not checked into version control. Never put a service-role key in a `NEXT_PUBLIC_` variable.
+API endpoints:
+
+| Method | Endpoint | Purpose |
+| --- | --- | --- |
+| GET | `/api/auth/session` | Current login status |
+| POST | `/api/auth/login` | Sign in |
+| POST | `/api/auth/register` | Create an account |
+| POST | `/api/auth/logout` | Sign out |
+| POST | `/api/auth/forgot-password` | Send recovery email |
+| POST | `/api/auth/reset-password` | Save a new password |
+| GET, POST | `/api/trips` | Read / save demo trip history |
+
+The Next.js `/api/auth/*` handlers set HttpOnly SameSite cookies and verify Supabase sessions. The `/api/trips` handler stores *demo request records* in a Supabase Postgres table protected by Row Level Security; only the authenticated user may read/write their records. Server/API credentials are not checked into version control. Never put a service-role key in a `NEXT_PUBLIC_` variable.
 
 **Important:** database-backed demo records do **not** dispatch drivers or constitute real bookings, verification, payment, insurance, or live location sharing. Those would require production integrations, safety controls, operator validation, legal/commercial agreements and end-to-end testing.
 

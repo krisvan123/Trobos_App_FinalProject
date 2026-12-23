@@ -40,7 +40,7 @@ export const Button: React.FC<ButtonProps> = ({
     secondary:
       "bg-slate-100 text-slate-900 hover:bg-slate-200 focus:ring-slate-300",
     emergency:
-      "bg-[#FF5500] text-white hover:bg-[#E64C00] shadow-emergency focus:ring-[#FF5500]",
+      "bg-[#C27651] text-white hover:bg-[#E64C00] shadow-emergency focus:ring-[#C27651]",
     outline:
       "border-2 border-slate-200 bg-white text-slate-800 hover:bg-slate-50 focus:ring-slate-400",
     ghost:

@@ -5,9 +5,10 @@ import Link from "next/link";
 import {
   ArrowRight, ArrowUpRight, Bike, CarFront, Check, ChevronDown,
   CircleHelp, Clock3, LocateFixed, MapPin, Minus, Moon, Plus,
-  Route, ShieldCheck, Sun, Truck, Users, Wrench, Zap,
+  Route, ShieldCheck, Sun, Truck, Users, Wrench,
 } from "lucide-react";
 import { useTrobosStore } from "@/store/useTrobosStore";
+import { BrandMark } from "@/components/common/BrandMark";
 import { InteractiveMap } from "@/components/map/InteractiveMap";
 import { BREAKDOWN_PROBLEMS, DEMO_PICKUP_POINTS, MOCK_LOCATIONS, WORKSHOP_DESTINATIONS, getPassengerTransportOption } from "@/lib/mockData";
 import { rankDemoWorkshops } from "@/lib/workshopRecommendation";
@@ -73,7 +74,7 @@ export function BookingPlanner() {
     <div className="tr-new-planner">
       <div className="tr-new-planner-header">
         <Link href="/" className="tr-new-wordmark" aria-label="Kembali ke halaman TROBOS">
-          <span><Zap size={18} strokeWidth={2.8}/></span> TROBOS<b>.</b>
+          <BrandMark/> TROBOS<b>.</b>
         </Link>
         <div className="tr-new-planner-tools">
           <span className="tr-new-guest"><span className="trobos-status-dot"/> DEMO MODE</span>

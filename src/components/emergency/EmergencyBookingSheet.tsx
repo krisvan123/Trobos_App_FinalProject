@@ -41,7 +41,7 @@ export function EmergencyBookingSheet({ isOpen, onClose }: Props) {
     confirmBooking();
     if (!remoteMode) return;
     try {
-      const identity = await fetch("/api/auth", { cache: "no-store" });
+      const identity = await fetch("/api/auth/session", { cache: "no-store" });
       const session = await identity.json().catch(() => ({}));
       if (!identity.ok || !session.authenticated) return;
       setSubmitting(true);

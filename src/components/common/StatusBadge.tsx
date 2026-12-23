@@ -38,7 +38,7 @@ export const StatusBadge: React.FC<StatusBadgeProps> = ({
       case "SEARCHING_TANDEM":
         return {
           label: "Mencari Tandem...",
-          color: "bg-orange-100 text-[#FF5500] border-orange-300",
+          color: "bg-orange-100 text-[#C27651] border-orange-300",
           icon: Radio,
           pulse: true,
         };

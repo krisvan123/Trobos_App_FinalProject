@@ -113,22 +113,22 @@ export default function TripsPage() {
               onClick={() => setSelectedTrip(trip)}
               className="bg-white dark:bg-slate-900 hover:bg-slate-50 dark:hover:bg-slate-800/60 border border-slate-200 dark:border-slate-800 rounded-2xl p-4 transition cursor-pointer shadow-sm group"
             >
-              <div className="flex items-center justify-between pb-2.5 border-b border-slate-100 dark:border-slate-800 text-xs">
-                <div className="flex items-center gap-2">
-                  <span className="font-mono font-bold text-slate-900 dark:text-white">
+              <div className="flex items-start sm:items-center justify-between gap-2 pb-2.5 border-b border-slate-100 dark:border-slate-800 text-xs">
+                <div className="flex flex-wrap items-center gap-x-2 gap-y-1 min-w-0">
+                  <span className="font-mono font-bold whitespace-nowrap w-full sm:w-auto text-slate-900 dark:text-white">
                     {trip.id}
                   </span>
-                  <span className="text-slate-400">•</span>
-                  <span className="text-slate-500 dark:text-slate-400">
+                  <span className="hidden sm:inline text-slate-400">•</span>
+                  <span className="whitespace-nowrap text-slate-500 dark:text-slate-400">
                     {formatDateIndo(trip.date)}
                   </span>
-                  <span className="text-slate-400">•</span>
-                  <span className="font-semibold text-red-600 dark:text-red-400 flex items-center gap-1 text-[11px]">
+                  <span className="hidden sm:inline text-slate-400">•</span>
+                  <span className="font-semibold whitespace-nowrap text-red-600 dark:text-red-400 flex items-center gap-1 text-[11px]">
                     <AlertTriangle className="w-3 h-3" />
                     <span>{trip.problemLabel || "Mesin Mati"}</span>
                   </span>
                 </div>
-                <div className="flex items-center gap-1 text-emerald-700 dark:text-emerald-400 font-semibold text-[11px] bg-emerald-50 dark:bg-emerald-950/60 px-2 py-0.5 rounded-md border border-emerald-200 dark:border-emerald-800">
+                <div className="flex shrink-0 whitespace-nowrap items-center gap-1 text-emerald-700 dark:text-emerald-400 font-semibold text-[11px] bg-emerald-50 dark:bg-emerald-950/60 px-2 py-0.5 rounded-md border border-emerald-200 dark:border-emerald-800">
                   <span>Evakuasi Berhasil</span>
                   <ChevronRight className="w-3.5 h-3.5 text-slate-400 group-hover:text-slate-700 dark:group-hover:text-slate-200" />
                 </div>

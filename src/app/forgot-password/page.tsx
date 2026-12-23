@@ -18,9 +18,9 @@ export default function ForgotPasswordPage() {
     if (!hasBackend) return;
     setBusy(true);
     try {
-      const response = await fetch("/api/auth", {
+      const response = await fetch("/api/auth/forgot-password", {
         method: "POST", headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ action: "recover", email: email.trim() }),
+        body: JSON.stringify({ email: email.trim() }),
       });
       const data = await response.json().catch(() => ({}));
       if (!response.ok) throw new Error(data.error || "Tidak dapat mengirim instruksi pemulihan.");

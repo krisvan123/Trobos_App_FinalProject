@@ -3,8 +3,9 @@
 import React, { useState } from "react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { House, Clock3, CarFront, ShieldCheck, CircleHelp, Bell, UserRound, Zap, LogOut, Sun, Moon } from "lucide-react";
+import { House, Clock3, CarFront, ShieldCheck, CircleHelp, Bell, UserRound, LogOut, Sun, Moon } from "lucide-react";
 import { useTrobosStore } from "@/store/useTrobosStore";
+import { BrandMark } from "@/components/common/BrandMark";
 import { LogoutConfirmModal } from "@/components/common/LogoutConfirmModal";
 
 const sections = [
@@ -26,7 +27,7 @@ export function DesktopSidebar() {
   return (
     <>
       <aside className="trobos-desktop-rail" aria-label="Navigasi utama desktop">
-        <Link href="/app" aria-label="TROBOS Beranda" className="trobos-rail-logo"><Zap size={22} strokeWidth={2.8}/></Link>
+        <Link href="/app" aria-label="TROBOS Beranda" className="trobos-rail-logo"><BrandMark size={47}/></Link>
         <nav aria-label="Menu aplikasi">
           {sections.map(({href,label,icon:Icon}) => {
             const visibleLabel = href === "/app" ? (trip && trip.status !== "REQUESTED" ? "Tracking" : "Pesan") : label;

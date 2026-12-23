@@ -25,7 +25,7 @@ export const PriceBreakdown: React.FC<PriceBreakdownProps> = ({ fare, className 
         <button
           type="button"
           onClick={() => setIsExpanded(!isExpanded)}
-          className="flex items-center gap-1 text-xs font-semibold text-[#FF4D00] hover:text-[#E64400] py-1 px-2.5 rounded-lg bg-orange-50 border border-orange-200 transition"
+          className="flex items-center gap-1 text-xs font-semibold text-[#C27651] hover:text-[#AD6240] py-1 px-2.5 rounded-lg bg-orange-50 border border-orange-200 transition"
         >
           <span>{isExpanded ? "Sembunyikan" : "Rincian"}</span>
           {isExpanded ? <ChevronUp className="w-3.5 h-3.5" /> : <ChevronDown className="w-3.5 h-3.5" />}
@@ -51,7 +51,7 @@ export const PriceBreakdown: React.FC<PriceBreakdownProps> = ({ fare, className 
           </div>
           <div className="pt-2 border-t border-slate-200 flex justify-between font-bold text-slate-900 text-sm">
             <span>Total Bayar</span>
-            <span className="text-[#FF4D00]">{formatRupiah(fare.totalFare)}</span>
+            <span className="text-[#C27651]">{formatRupiah(fare.totalFare)}</span>
           </div>
         </div>
       )}

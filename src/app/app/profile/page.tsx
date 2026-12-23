@@ -47,9 +47,9 @@ export default function ProfilePage() {
           <User className="w-8 h-8"/>
         </div>
         <div className="flex-1 min-w-0">
-          <div className="flex items-center gap-2">
-            <h1 className="text-lg font-black text-slate-900 dark:text-white truncate">{user.name}</h1>
-            <span className="inline-flex items-center gap-1 text-[10px] font-bold text-emerald-700 dark:text-emerald-400 bg-emerald-50 dark:bg-emerald-950/60 px-2 py-0.5 rounded-full border border-emerald-200 dark:border-emerald-800">
+          <div className="flex flex-wrap items-center gap-x-2 gap-y-1">
+            <h1 className="text-lg font-black text-slate-900 dark:text-white break-words min-w-0">{user.name}</h1>
+            <span className="inline-flex items-center gap-1 whitespace-nowrap text-[10px] font-bold text-emerald-700 dark:text-emerald-400 bg-emerald-50 dark:bg-emerald-950/60 px-2 py-0.5 rounded-full border border-emerald-200 dark:border-emerald-800">
               <CheckCircle2 className="w-3 h-3 text-slate-400" /> Profil Demo
             </span>
           </div>

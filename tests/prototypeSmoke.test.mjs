@@ -52,3 +52,19 @@ test("booking summary action remains wired to a draft trip",()=>{
   assert.match(planner,/className="tr-new-booking-cta" onClick=\{\(\)=>startBooking\(\)\}/);
   assert.match(planner,/Lanjut ke ringkasan/);
 });
+test("every page uses the shared copper logo",()=>{
+  for(const file of ["src/components/navigation/Navbar.tsx","src/components/navigation/DesktopSidebar.tsx",
+    "src/components/public/BrandExperience.tsx","src/components/booking/BookingPlanner.tsx","src/app/driver/page.tsx"]){
+    assert.match(source(file),/<BrandMark/);
+    assert.doesNotMatch(source(file),/#FF4D00/i);
+  }
+});
+test("auth pages call their own endpoint",()=>{
+  const calls={"src/app/login/page.tsx":"login","src/app/register/page.tsx":"register",
+    "src/app/forgot-password/page.tsx":"forgot-password","src/app/reset-password/page.tsx":"reset-password",
+    "src/components/common/LogoutConfirmModal.tsx":"logout","src/components/emergency/EmergencyBookingSheet.tsx":"session"};
+  for(const [file,name] of Object.entries(calls)){
+    assert.ok(source(file).includes(`fetch("/api/auth/${name}"`),file);
+    assert.ok(source(`src/app/api/auth/${name}/route.ts`).length>0);
+  }
+});
